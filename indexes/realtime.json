@@ -1,41 +1,41 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T17:06:34+00:00",
+  "generated_at": "2026-12-02T22:29:39+00:00",
   "source": "GitHub Actions intraday index quote relay",
   "refresh_target_seconds": 300,
-  "market_time": "2026-12-02 01:06:34",
+  "market_time": "2026-12-03 06:29:39",
   "quotes": {
     "sh000001": {
-      "price": 3653.22,
-      "prev_close": 3674.49,
-      "change": -21.27,
-      "change_pct": -0.58,
+      "price": 3667.76,
+      "prev_close": 3653.22,
+      "change": 14.54,
+      "change_pct": 0.4,
       "provider_time": null,
       "time_verified": false,
       "date": "",
       "source": "东方财富实时行情",
       "has_ohlc": true,
-      "open": 3644.2,
-      "high": 3667.18,
-      "low": 3640.41,
-      "volume": 546740435.0,
-      "amount": 887296263000.5
+      "open": 3655.25,
+      "high": 3682.58,
+      "low": 3649.23,
+      "volume": 478782352.0,
+      "amount": 835437352073.2
     },
     "sz399001": {
-      "price": 11001.46,
-      "prev_close": 11153.74,
-      "change": -152.28,
-      "change_pct": -1.37,
+      "price": 11062.43,
+      "prev_close": 11001.46,
+      "change": 60.97,
+      "change_pct": 0.55,
       "provider_time": null,
       "time_verified": false,
       "date": "",
       "source": "东方财富实时行情",
       "has_ohlc": true,
-      "open": 11034.14,
-      "high": 11137.79,
-      "low": 10949.83,
-      "volume": 658795161.0,
-      "amount": 1012268427616.1874
+      "open": 11046.89,
+      "high": 11140.06,
+      "low": 10946.99,
+      "volume": 621285886.0,
+      "amount": 982838230519.6696
     }
   }
 }
