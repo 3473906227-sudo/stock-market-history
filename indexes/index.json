@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-03T02:22:55+00:00",
+  "updated_utc": "2026-12-03T08:37:24+00:00",
   "success_count": 2,
   "failed_codes": [],
   "indices": [
@@ -12,9 +12,9 @@
       "source_dates": [
         "Yahoo Finance=2026-12-03"
       ],
-      "updated_utc": "2026-12-03T02:22:54+00:00",
-      "session": "intraday",
-      "collected_at_cn": "2026-12-03T10:22:52+08:00",
+      "updated_utc": "2026-12-03T08:37:23+00:00",
+      "session": "final",
+      "collected_at_cn": "2026-12-03T16:37:22+08:00",
       "status": "ok"
     },
     {
@@ -26,9 +26,9 @@
       "source_dates": [
         "Yahoo Finance=2026-12-03"
       ],
-      "updated_utc": "2026-12-03T02:22:55+00:00",
-      "session": "intraday",
-      "collected_at_cn": "2026-12-03T10:22:52+08:00",
+      "updated_utc": "2026-12-03T08:37:24+00:00",
+      "session": "final",
+      "collected_at_cn": "2026-12-03T16:37:22+08:00",
       "status": "ok"
     }
   ]
