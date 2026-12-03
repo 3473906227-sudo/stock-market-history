@@ -1,1113 +1,1113 @@
 {
   "ok": true,
-  "generated_utc": "2026-12-02T08:02:44+00:00",
+  "generated_utc": "2026-12-03T02:59:10+00:00",
   "count": 158,
   "stocks": [
     {
       "symbol": "000063",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:22+00:00"
+      "synced_utc": "2026-12-03T02:56:21+00:00"
     },
     {
       "symbol": "000157",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:23+00:00"
+      "synced_utc": "2026-12-03T02:56:22+00:00"
     },
     {
       "symbol": "000333",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3207,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3208,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:24+00:00"
+      "synced_utc": "2026-12-03T02:56:23+00:00"
     },
     {
       "symbol": "000338",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:24+00:00"
+      "synced_utc": "2026-12-03T02:56:24+00:00"
     },
     {
       "symbol": "000400",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:25+00:00"
+      "synced_utc": "2026-12-03T02:56:25+00:00"
     },
     {
       "symbol": "000425",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:26+00:00"
+      "synced_utc": "2026-12-03T02:56:26+00:00"
     },
     {
       "symbol": "000538",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:27+00:00"
+      "synced_utc": "2026-12-03T02:56:27+00:00"
     },
     {
       "symbol": "000568",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:28+00:00"
+      "synced_utc": "2026-12-03T02:56:28+00:00"
     },
     {
       "symbol": "000596",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:29+00:00"
+      "synced_utc": "2026-12-03T02:56:29+00:00"
     },
     {
       "symbol": "000651",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:30+00:00"
+      "synced_utc": "2026-12-03T02:56:30+00:00"
     },
     {
       "symbol": "000719",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:31+00:00"
+      "synced_utc": "2026-12-03T02:56:31+00:00"
     },
     {
       "symbol": "000858",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:32+00:00"
+      "synced_utc": "2026-12-03T02:56:32+00:00"
     },
     {
       "symbol": "000895",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:33+00:00"
+      "synced_utc": "2026-12-03T02:56:33+00:00"
     },
     {
       "symbol": "000938",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:34+00:00"
+      "synced_utc": "2026-12-03T02:56:34+00:00"
     },
     {
       "symbol": "000963",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:35+00:00"
+      "synced_utc": "2026-12-03T02:56:35+00:00"
     },
     {
       "symbol": "000977",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:36+00:00"
+      "synced_utc": "2026-12-03T02:56:36+00:00"
     },
     {
       "symbol": "000999",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:37+00:00"
+      "synced_utc": "2026-12-03T02:56:37+00:00"
     },
     {
       "symbol": "002001",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:38+00:00"
+      "synced_utc": "2026-12-03T02:56:38+00:00"
     },
     {
       "symbol": "002027",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:39+00:00"
+      "synced_utc": "2026-12-03T02:56:39+00:00"
     },
     {
       "symbol": "002028",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:40+00:00"
+      "synced_utc": "2026-12-03T02:56:40+00:00"
     },
     {
       "symbol": "002050",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:41+00:00"
+      "synced_utc": "2026-12-03T02:56:41+00:00"
     },
     {
       "symbol": "002078",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:42+00:00"
+      "synced_utc": "2026-12-03T02:56:42+00:00"
     },
     {
       "symbol": "002138",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:43+00:00"
+      "synced_utc": "2026-12-03T02:56:43+00:00"
     },
     {
       "symbol": "002142",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:44+00:00"
+      "synced_utc": "2026-12-03T02:56:44+00:00"
     },
     {
       "symbol": "002179",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:45+00:00"
+      "synced_utc": "2026-12-03T02:56:45+00:00"
     },
     {
       "symbol": "002230",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:46+00:00"
+      "synced_utc": "2026-12-03T02:56:46+00:00"
     },
     {
       "symbol": "002236",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:46+00:00"
+      "synced_utc": "2026-12-03T02:56:47+00:00"
     },
     {
       "symbol": "002241",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:47+00:00"
+      "synced_utc": "2026-12-03T02:56:48+00:00"
     },
     {
       "symbol": "002311",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:48+00:00"
+      "synced_utc": "2026-12-03T02:56:49+00:00"
     },
     {
       "symbol": "002352",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:49+00:00"
+      "synced_utc": "2026-12-03T02:56:50+00:00"
     },
     {
       "symbol": "002371",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:50+00:00"
+      "synced_utc": "2026-12-03T02:56:51+00:00"
     },
     {
       "symbol": "002415",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:51+00:00"
+      "synced_utc": "2026-12-03T02:56:52+00:00"
     },
     {
       "symbol": "002422",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:52+00:00"
+      "synced_utc": "2026-12-03T02:56:53+00:00"
     },
     {
       "symbol": "002463",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3954,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3955,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:53+00:00"
+      "synced_utc": "2026-12-03T02:56:54+00:00"
     },
     {
       "symbol": "002475",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3934,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3935,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:54+00:00"
+      "synced_utc": "2026-12-03T02:56:55+00:00"
     },
     {
       "symbol": "002517",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3881,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3882,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:55+00:00"
+      "synced_utc": "2026-12-03T02:56:56+00:00"
     },
     {
       "symbol": "002555",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3828,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3829,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:56+00:00"
+      "synced_utc": "2026-12-03T02:56:57+00:00"
     },
     {
       "symbol": "002558",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3828,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3829,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:57+00:00"
+      "synced_utc": "2026-12-03T02:56:57+00:00"
     },
     {
       "symbol": "002594",
       "latest_trading_day": "2026-12-02",
       "rows": 3747,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:57+00:00"
+      "synced_utc": "2026-12-03T02:56:58+00:00"
     },
     {
       "symbol": "002602",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3726,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3727,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:58+00:00"
+      "synced_utc": "2026-12-03T02:56:59+00:00"
     },
     {
       "symbol": "002648",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3623,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3624,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:00:59+00:00"
+      "synced_utc": "2026-12-03T02:57:00+00:00"
     },
     {
       "symbol": "002714",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3121,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3122,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:00+00:00"
+      "synced_utc": "2026-12-03T02:57:01+00:00"
     },
     {
       "symbol": "002841",
-      "latest_trading_day": "2026-12-01",
-      "rows": 2394,
+      "latest_trading_day": "2026-12-02",
+      "rows": 2395,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:01+00:00"
+      "synced_utc": "2026-12-03T02:57:02+00:00"
     },
     {
       "symbol": "002850",
-      "latest_trading_day": "2026-12-01",
-      "rows": 2369,
+      "latest_trading_day": "2026-12-02",
+      "rows": 2370,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:02+00:00"
+      "synced_utc": "2026-12-03T02:57:03+00:00"
     },
     {
       "symbol": "002916",
-      "latest_trading_day": "2026-12-01",
-      "rows": 2175,
+      "latest_trading_day": "2026-12-02",
+      "rows": 2176,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:03+00:00"
+      "synced_utc": "2026-12-03T02:57:04+00:00"
     },
     {
       "symbol": "002920",
-      "latest_trading_day": "2026-12-01",
-      "rows": 2166,
+      "latest_trading_day": "2026-12-02",
+      "rows": 2167,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:03+00:00"
+      "synced_utc": "2026-12-03T02:57:05+00:00"
     },
     {
       "symbol": "002938",
-      "latest_trading_day": "2026-12-01",
-      "rows": 1987,
+      "latest_trading_day": "2026-12-02",
+      "rows": 1988,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:04+00:00"
+      "synced_utc": "2026-12-03T02:57:06+00:00"
     },
     {
       "symbol": "003816",
       "latest_trading_day": "2026-12-02",
       "rows": 1762,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:05+00:00"
+      "synced_utc": "2026-12-03T02:57:06+00:00"
     },
     {
       "symbol": "300015",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:06+00:00"
+      "synced_utc": "2026-12-03T02:57:07+00:00"
     },
     {
       "symbol": "300033",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:07+00:00"
+      "synced_utc": "2026-12-03T02:57:08+00:00"
     },
     {
       "symbol": "300058",
-      "latest_trading_day": "2026-12-01",
+      "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:08+00:00"
+      "synced_utc": "2026-12-03T02:57:09+00:00"
     },
     {
       "symbol": "300124",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3928,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3929,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:09+00:00"
+      "synced_utc": "2026-12-03T02:57:10+00:00"
     },
     {
       "symbol": "300274",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3663,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3664,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:10+00:00"
+      "synced_utc": "2026-12-03T02:57:11+00:00"
     },
     {
       "symbol": "300308",
-      "latest_trading_day": "2026-12-01",
-      "rows": 3559,
+      "latest_trading_day": "2026-12-02",
+      "rows": 3560,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:10+00:00"
+      "synced_utc": "2026-12-03T02:57:12+00:00"
     },
     {
       "symbol": "300394",
-      "latest_trading_day": "2026-12-01",
-      "rows": 2863,
+      "latest_trading_day": "2026-12-02",
+      "rows": 2864,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:11+00:00"
+      "synced_utc": "2026-12-03T02:57:13+00:00"
     },
     {
       "symbol": "300413",
-      "latest_trading_day": "2026-12-01",
-      "rows": 2882,
+      "latest_trading_day": "2026-12-02",
+      "rows": 2883,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:12+00:00"
+      "synced_utc": "2026-12-03T02:57:14+00:00"
     },
     {
       "symbol": "300502",
-      "latest_trading_day": "2026-12-01",
-      "rows": 2612,
+      "latest_trading_day": "2026-12-02",
+      "rows": 2613,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:13+00:00"
+      "synced_utc": "2026-12-03T02:57:15+00:00"
     },
     {
       "symbol": "300750",
       "latest_trading_day": "2026-12-02",
       "rows": 2058,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:14+00:00"
+      "synced_utc": "2026-12-03T02:57:16+00:00"
     },
     {
       "symbol": "300760",
-      "latest_trading_day": "2026-12-01",
-      "rows": 1973,
+      "latest_trading_day": "2026-12-02",
+      "rows": 1974,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:15+00:00"
+      "synced_utc": "2026-12-03T02:57:17+00:00"
     },
     {
       "symbol": "600018",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:16+00:00"
+      "synced_utc": "2026-12-03T02:57:18+00:00"
     },
     {
       "symbol": "600025",
       "latest_trading_day": "2026-12-02",
       "rows": 2174,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:17+00:00"
+      "synced_utc": "2026-12-03T02:57:19+00:00"
     },
     {
       "symbol": "600030",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:18+00:00"
+      "synced_utc": "2026-12-03T02:57:20+00:00"
     },
     {
       "symbol": "600031",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:19+00:00"
+      "synced_utc": "2026-12-03T02:57:21+00:00"
     },
     {
       "symbol": "600036",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:19+00:00"
+      "synced_utc": "2026-12-03T02:57:22+00:00"
     },
     {
       "symbol": "600050",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:20+00:00"
+      "synced_utc": "2026-12-03T02:57:23+00:00"
     },
     {
       "symbol": "600066",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:21+00:00"
+      "synced_utc": "2026-12-03T02:57:24+00:00"
     },
     {
       "symbol": "600085",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:22+00:00"
+      "synced_utc": "2026-12-03T02:57:25+00:00"
     },
     {
       "symbol": "600089",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:23+00:00"
+      "synced_utc": "2026-12-03T02:57:26+00:00"
     },
     {
       "symbol": "600111",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:24+00:00"
+      "synced_utc": "2026-12-03T02:57:27+00:00"
     },
     {
       "symbol": "600132",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:25+00:00"
+      "synced_utc": "2026-12-03T02:57:29+00:00"
     },
     {
       "symbol": "600150",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:26+00:00"
+      "synced_utc": "2026-12-03T02:57:30+00:00"
     },
     {
       "symbol": "600161",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:27+00:00"
+      "synced_utc": "2026-12-03T02:57:31+00:00"
     },
     {
       "symbol": "600183",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:28+00:00"
+      "synced_utc": "2026-12-03T02:57:32+00:00"
     },
     {
       "symbol": "600276",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:29+00:00"
+      "synced_utc": "2026-12-03T02:57:33+00:00"
     },
     {
       "symbol": "600298",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:30+00:00"
+      "synced_utc": "2026-12-03T02:57:34+00:00"
     },
     {
       "symbol": "600309",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:31+00:00"
+      "synced_utc": "2026-12-03T02:57:36+00:00"
     },
     {
       "symbol": "600332",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:32+00:00"
+      "synced_utc": "2026-12-03T02:57:37+00:00"
     },
     {
       "symbol": "600373",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:33+00:00"
+      "synced_utc": "2026-12-03T02:57:38+00:00"
     },
     {
       "symbol": "600406",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:34+00:00"
+      "synced_utc": "2026-12-03T02:57:39+00:00"
     },
     {
       "symbol": "600415",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:35+00:00"
+      "synced_utc": "2026-12-03T02:57:40+00:00"
     },
     {
       "symbol": "600426",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:36+00:00"
+      "synced_utc": "2026-12-03T02:57:41+00:00"
     },
     {
       "symbol": "600436",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:37+00:00"
+      "synced_utc": "2026-12-03T02:57:42+00:00"
     },
     {
       "symbol": "600489",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:38+00:00"
+      "synced_utc": "2026-12-03T02:57:48+00:00"
     },
     {
       "symbol": "600519",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:39+00:00"
+      "synced_utc": "2026-12-03T02:57:50+00:00"
     },
     {
       "symbol": "600547",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:40+00:00"
+      "synced_utc": "2026-12-03T02:57:51+00:00"
     },
     {
       "symbol": "600584",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:40+00:00"
+      "synced_utc": "2026-12-03T02:57:52+00:00"
     },
     {
       "symbol": "600600",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:41+00:00"
+      "synced_utc": "2026-12-03T02:57:53+00:00"
     },
     {
       "symbol": "600660",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:42+00:00"
+      "synced_utc": "2026-12-03T02:57:54+00:00"
     },
     {
       "symbol": "600674",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:43+00:00"
+      "synced_utc": "2026-12-03T02:57:55+00:00"
     },
     {
       "symbol": "600690",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:44+00:00"
+      "synced_utc": "2026-12-03T02:57:57+00:00"
     },
     {
       "symbol": "600729",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:45+00:00"
+      "synced_utc": "2026-12-03T02:57:58+00:00"
     },
     {
       "symbol": "600757",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:46+00:00"
+      "synced_utc": "2026-12-03T02:57:59+00:00"
     },
     {
       "symbol": "600809",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:47+00:00"
+      "synced_utc": "2026-12-03T02:58:00+00:00"
     },
     {
       "symbol": "600845",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:48+00:00"
+      "synced_utc": "2026-12-03T02:58:01+00:00"
     },
     {
       "symbol": "600886",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:49+00:00"
+      "synced_utc": "2026-12-03T02:58:02+00:00"
     },
     {
       "symbol": "600887",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:50+00:00"
+      "synced_utc": "2026-12-03T02:58:04+00:00"
     },
     {
       "symbol": "600900",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:51+00:00"
+      "synced_utc": "2026-12-03T02:58:05+00:00"
     },
     {
       "symbol": "600919",
       "latest_trading_day": "2026-12-02",
       "rows": 2509,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:52+00:00"
+      "synced_utc": "2026-12-03T02:58:06+00:00"
     },
     {
       "symbol": "600926",
       "latest_trading_day": "2026-12-02",
       "rows": 2454,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:53+00:00"
+      "synced_utc": "2026-12-03T02:58:07+00:00"
     },
     {
       "symbol": "600938",
       "latest_trading_day": "2026-12-02",
       "rows": 1120,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:53+00:00"
+      "synced_utc": "2026-12-03T02:58:08+00:00"
     },
     {
       "symbol": "600941",
       "latest_trading_day": "2026-12-02",
       "rows": 1189,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:54+00:00"
+      "synced_utc": "2026-12-03T02:58:09+00:00"
     },
     {
       "symbol": "600989",
       "latest_trading_day": "2026-12-02",
       "rows": 1833,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:55+00:00"
+      "synced_utc": "2026-12-03T02:58:09+00:00"
     },
     {
       "symbol": "601009",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:56+00:00"
+      "synced_utc": "2026-12-03T02:58:11+00:00"
     },
     {
       "symbol": "601019",
       "latest_trading_day": "2026-12-02",
       "rows": 2191,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:57+00:00"
+      "synced_utc": "2026-12-03T02:58:12+00:00"
     },
     {
       "symbol": "601021",
       "latest_trading_day": "2026-12-02",
       "rows": 2883,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:58+00:00"
+      "synced_utc": "2026-12-03T02:58:13+00:00"
     },
     {
       "symbol": "601088",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:01:59+00:00"
+      "synced_utc": "2026-12-03T02:58:14+00:00"
     },
     {
       "symbol": "601098",
       "latest_trading_day": "2026-12-02",
       "rows": 3912,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:00+00:00"
+      "synced_utc": "2026-12-03T02:58:15+00:00"
     },
     {
       "symbol": "601100",
       "latest_trading_day": "2026-12-02",
       "rows": 3667,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:00+00:00"
+      "synced_utc": "2026-12-03T02:58:16+00:00"
     },
     {
       "symbol": "601117",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:01+00:00"
+      "synced_utc": "2026-12-03T02:58:17+00:00"
     },
     {
       "symbol": "601138",
       "latest_trading_day": "2026-12-02",
       "rows": 2059,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:02+00:00"
+      "synced_utc": "2026-12-03T02:58:18+00:00"
     },
     {
       "symbol": "601166",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:03+00:00"
+      "synced_utc": "2026-12-03T02:58:19+00:00"
     },
     {
       "symbol": "601186",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:04+00:00"
+      "synced_utc": "2026-12-03T02:58:20+00:00"
     },
     {
       "symbol": "601225",
       "latest_trading_day": "2026-12-02",
       "rows": 3122,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:05+00:00"
+      "synced_utc": "2026-12-03T02:58:21+00:00"
     },
     {
       "symbol": "601288",
       "latest_trading_day": "2026-12-02",
       "rows": 3979,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:06+00:00"
+      "synced_utc": "2026-12-03T02:58:22+00:00"
     },
     {
       "symbol": "601318",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:07+00:00"
+      "synced_utc": "2026-12-03T02:58:24+00:00"
     },
     {
       "symbol": "601336",
       "latest_trading_day": "2026-12-02",
       "rows": 3632,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:07+00:00"
+      "synced_utc": "2026-12-03T02:58:25+00:00"
     },
     {
       "symbol": "601390",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:08+00:00"
+      "synced_utc": "2026-12-03T02:58:26+00:00"
     },
     {
       "symbol": "601398",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:09+00:00"
+      "synced_utc": "2026-12-03T02:58:27+00:00"
     },
     {
       "symbol": "601600",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:10+00:00"
+      "synced_utc": "2026-12-03T02:58:28+00:00"
     },
     {
       "symbol": "601601",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:11+00:00"
+      "synced_utc": "2026-12-03T02:58:29+00:00"
     },
     {
       "symbol": "601607",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:12+00:00"
+      "synced_utc": "2026-12-03T02:58:30+00:00"
     },
     {
       "symbol": "601658",
       "latest_trading_day": "2026-12-02",
       "rows": 1692,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:13+00:00"
+      "synced_utc": "2026-12-03T02:58:31+00:00"
     },
     {
       "symbol": "601668",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:14+00:00"
+      "synced_utc": "2026-12-03T02:58:32+00:00"
     },
     {
       "symbol": "601689",
       "latest_trading_day": "2026-12-02",
       "rows": 2847,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:15+00:00"
+      "synced_utc": "2026-12-03T02:58:33+00:00"
     },
     {
       "symbol": "601728",
       "latest_trading_day": "2026-12-02",
       "rows": 1279,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:15+00:00"
+      "synced_utc": "2026-12-03T02:58:34+00:00"
     },
     {
       "symbol": "601766",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:16+00:00"
+      "synced_utc": "2026-12-03T02:58:35+00:00"
     },
     {
       "symbol": "601799",
       "latest_trading_day": "2026-12-02",
       "rows": 3845,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:17+00:00"
+      "synced_utc": "2026-12-03T02:58:37+00:00"
     },
     {
       "symbol": "601801",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:18+00:00"
+      "synced_utc": "2026-12-03T02:58:38+00:00"
     },
     {
       "symbol": "601811",
       "latest_trading_day": "2026-12-02",
       "rows": 2505,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:19+00:00"
+      "synced_utc": "2026-12-03T02:58:39+00:00"
     },
     {
       "symbol": "601816",
       "latest_trading_day": "2026-12-02",
       "rows": 1666,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:20+00:00"
+      "synced_utc": "2026-12-03T02:58:40+00:00"
     },
     {
       "symbol": "601888",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:21+00:00"
+      "synced_utc": "2026-12-03T02:58:41+00:00"
     },
     {
       "symbol": "601899",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:22+00:00"
+      "synced_utc": "2026-12-03T02:58:42+00:00"
     },
     {
       "symbol": "601900",
       "latest_trading_day": "2026-12-02",
       "rows": 2626,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:23+00:00"
+      "synced_utc": "2026-12-03T02:58:43+00:00"
     },
     {
       "symbol": "601921",
       "latest_trading_day": "2026-12-02",
       "rows": 1299,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:23+00:00"
+      "synced_utc": "2026-12-03T02:58:44+00:00"
     },
     {
       "symbol": "601928",
       "latest_trading_day": "2026-12-02",
       "rows": 3644,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:24+00:00"
+      "synced_utc": "2026-12-03T02:58:45+00:00"
     },
     {
       "symbol": "601939",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:25+00:00"
+      "synced_utc": "2026-12-03T02:58:46+00:00"
     },
     {
       "symbol": "601949",
       "latest_trading_day": "2026-12-02",
       "rows": 2253,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:26+00:00"
+      "synced_utc": "2026-12-03T02:58:47+00:00"
     },
     {
       "symbol": "601985",
       "latest_trading_day": "2026-12-02",
       "rows": 2790,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:27+00:00"
+      "synced_utc": "2026-12-03T02:58:48+00:00"
     },
     {
       "symbol": "601988",
       "latest_trading_day": "2026-12-02",
       "rows": 4000,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:28+00:00"
+      "synced_utc": "2026-12-03T02:58:49+00:00"
     },
     {
       "symbol": "603019",
       "latest_trading_day": "2026-12-02",
       "rows": 2935,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:28+00:00"
+      "synced_utc": "2026-12-03T02:58:50+00:00"
     },
     {
       "symbol": "603195",
       "latest_trading_day": "2026-12-02",
       "rows": 1657,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:29+00:00"
+      "synced_utc": "2026-12-03T02:58:51+00:00"
     },
     {
       "symbol": "603259",
       "latest_trading_day": "2026-12-02",
       "rows": 2082,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:30+00:00"
+      "synced_utc": "2026-12-03T02:58:52+00:00"
     },
     {
       "symbol": "603288",
       "latest_trading_day": "2026-12-02",
       "rows": 3117,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:31+00:00"
+      "synced_utc": "2026-12-03T02:58:53+00:00"
     },
     {
       "symbol": "603338",
       "latest_trading_day": "2026-12-02",
       "rows": 2843,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:32+00:00"
+      "synced_utc": "2026-12-03T02:58:55+00:00"
     },
     {
       "symbol": "603444",
       "latest_trading_day": "2026-12-02",
       "rows": 2406,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:33+00:00"
+      "synced_utc": "2026-12-03T02:58:56+00:00"
     },
     {
       "symbol": "603501",
       "latest_trading_day": "2026-12-02",
       "rows": 2328,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:34+00:00"
+      "synced_utc": "2026-12-03T02:58:57+00:00"
     },
     {
       "symbol": "603605",
       "latest_trading_day": "2026-12-02",
       "rows": 2196,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:34+00:00"
+      "synced_utc": "2026-12-03T02:58:58+00:00"
     },
     {
       "symbol": "603833",
       "latest_trading_day": "2026-12-02",
       "rows": 2352,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:35+00:00"
+      "synced_utc": "2026-12-03T02:58:59+00:00"
     },
     {
       "symbol": "603899",
       "latest_trading_day": "2026-12-02",
       "rows": 2879,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:36+00:00"
+      "synced_utc": "2026-12-03T02:59:00+00:00"
     },
     {
       "symbol": "603939",
       "latest_trading_day": "2026-12-02",
       "rows": 2864,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:37+00:00"
+      "synced_utc": "2026-12-03T02:59:01+00:00"
     },
     {
       "symbol": "603986",
       "latest_trading_day": "2026-12-02",
       "rows": 2497,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:38+00:00"
+      "synced_utc": "2026-12-03T02:59:02+00:00"
     },
     {
       "symbol": "603993",
       "latest_trading_day": "2026-12-02",
       "rows": 3438,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:39+00:00"
+      "synced_utc": "2026-12-03T02:59:03+00:00"
     },
     {
       "symbol": "605117",
       "latest_trading_day": "2026-12-02",
       "rows": 1363,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:39+00:00"
+      "synced_utc": "2026-12-03T02:59:04+00:00"
     },
     {
       "symbol": "605499",
       "latest_trading_day": "2026-12-02",
       "rows": 1339,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:40+00:00"
+      "synced_utc": "2026-12-03T02:59:05+00:00"
     },
     {
       "symbol": "688041",
       "latest_trading_day": "2026-12-02",
       "rows": 1043,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:41+00:00"
+      "synced_utc": "2026-12-03T02:59:06+00:00"
     },
     {
       "symbol": "688111",
       "latest_trading_day": "2026-12-02",
       "rows": 1708,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:42+00:00"
+      "synced_utc": "2026-12-03T02:59:07+00:00"
     },
     {
       "symbol": "688271",
       "latest_trading_day": "2026-12-02",
       "rows": 1037,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:43+00:00"
+      "synced_utc": "2026-12-03T02:59:08+00:00"
     },
     {
       "symbol": "688981",
       "latest_trading_day": "2026-12-02",
       "rows": 1548,
       "source": "Yahoo Finance",
-      "synced_utc": "2026-12-02T08:02:43+00:00"
+      "synced_utc": "2026-12-03T02:59:09+00:00"
     }
   ]
 }
