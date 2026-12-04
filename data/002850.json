@@ -1,8 +1,8 @@
 {
   "symbol": "002850",
   "source": "Yahoo Finance",
-  "rows": 2370,
-  "latest_trading_day": "2026-12-02",
-  "synced_utc": "2026-12-03T12:40:17+00:00",
-  "sync_mode": "regular_daily"
+  "rows": 2371,
+  "latest_trading_day": "2026-12-03",
+  "synced_utc": "2026-12-04T04:43:31+00:00",
+  "sync_mode": "preclose_history_only"
 }
