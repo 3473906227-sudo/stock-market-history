@@ -1,14 +1,14 @@
 {
   "code": "sz399001",
   "name": "深证成指",
-  "latest_trading_day": "2026-12-04",
+  "latest_trading_day": "2026-12-07",
   "rows": 800,
   "source": "Yahoo Finance",
   "source_dates": [
-    "Yahoo Finance=2026-12-04"
+    "Yahoo Finance=2026-12-07"
   ],
-  "updated_utc": "2026-12-04T15:52:48+00:00",
+  "updated_utc": "2026-12-07T13:32:07+00:00",
   "session": "final",
-  "collected_at_cn": "2026-12-04T23:52:46+08:00",
+  "collected_at_cn": "2026-12-07T21:32:05+08:00",
   "status": "ok"
 }
