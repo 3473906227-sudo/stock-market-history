@@ -3,6 +3,6 @@
   "source": "Yahoo Finance",
   "rows": 4000,
   "latest_trading_day": "2026-12-04",
-  "synced_utc": "2026-12-07T20:45:46+00:00",
+  "synced_utc": "2026-12-07T20:54:45+00:00",
   "sync_mode": "preclose_history_only"
 }
