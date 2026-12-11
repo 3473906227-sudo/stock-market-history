@@ -120,7 +120,12 @@ def fetch_one(info: tuple[str, str, str, str]) -> tuple[pd.DataFrame, str, list[
         end = (datetime.now(TZ_CN).date() + timedelta(days=1)).strftime("%Y%m%d")
 
         try:
-            raw = ak.index_zh_a_hist(
+            # AKShare 1.20.44 起将 index_zh_a_hist 更名为 index_zh_hist_em。
+            # 优先调用新名称，同时兼容尚未升级的旧版本。
+            em_hist = getattr(ak, "index_zh_hist_em", None) or getattr(ak, "index_zh_a_hist", None)
+            if em_hist is None:
+                raise AttributeError("AKShare 缺少 index_zh_hist_em/index_zh_a_hist")
+            raw = em_hist(
                 symbol=east_code,
                 period="daily",
                 start_date=start,
@@ -132,7 +137,12 @@ def fetch_one(info: tuple[str, str, str, str]) -> tuple[pd.DataFrame, str, list[
             errors.append("东方财富: " + str(exc)[:220])
 
         try:
-            raw = ak.stock_zh_index_daily(symbol=sina_code)
+            # AKShare 1.20.44 起将 stock_zh_index_daily 更名为 index_zh_daily_sina。
+            # 优先调用新名称，同时兼容尚未升级的旧版本。
+            sina_hist = getattr(ak, "index_zh_daily_sina", None) or getattr(ak, "stock_zh_index_daily", None)
+            if sina_hist is None:
+                raise AttributeError("AKShare 缺少 index_zh_daily_sina/stock_zh_index_daily")
+            raw = sina_hist(symbol=sina_code)
             frame = normalize(raw)
             candidates.append((frame, "AKShare / 新浪指数"))
         except Exception as exc:
