@@ -1,14 +1,15 @@
 {
   "code": "sh000001",
   "name": "上证指数",
-  "latest_trading_day": "2026-12-09",
+  "latest_trading_day": "2026-12-10",
   "rows": 800,
-  "source": "Yahoo Finance",
+  "source": "AKShare / 新浪指数",
   "source_dates": [
+    "AKShare / 新浪指数=2026-12-10",
     "Yahoo Finance=2026-12-09"
   ],
-  "updated_utc": "2026-12-11T00:00:08+00:00",
+  "updated_utc": "2026-12-11T01:21:55+00:00",
   "session": "final",
-  "collected_at_cn": "2026-12-11T08:00:07+08:00",
+  "collected_at_cn": "2026-12-11T09:21:52+08:00",
   "status": "ok"
 }
