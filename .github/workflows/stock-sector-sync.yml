@@ -24,6 +24,7 @@ on:
   schedule:
     # 北京时间17:05。交易所休市日由前置检查过滤。
     - cron: '5 9 * * 1-5'
+    - cron: '43 1 * * 6' # 周六09:43，仅补采未完整的最近交易日
   pull_request:
     paths:
       - sector_sync.py
@@ -69,13 +70,10 @@ jobs:
           sparse-checkout: |
             tools
             data/sectors
-      - name: Check A-share exchange calendar
-        id: calendar
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_run'
-        run: python tools/github_schedule_trigger.py --check-trading-day
+      # sector_daily_gate 自行按交易所日历计算最近完整收盘交易日；
+      # 即使任务延迟到周末，也应补齐上一交易日，已齐则不重复下载。
       - name: Check verified coverage for the latest closed session
         id: gate
-        if: (github.event_name != 'schedule' && github.event_name != 'workflow_run') || steps.calendar.outputs.trading_day == 'true'
         env:
           SECTOR_FORCE_UPDATE: ${{ inputs.force || 'false' }}
           SECTOR_QUOTES_ONLY: ${{ inputs.quotes_only || 'false' }}
