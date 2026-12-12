@@ -3,13 +3,13 @@
   "name": "上证指数",
   "latest_trading_day": "2026-12-11",
   "rows": 800,
-  "source": "Yahoo Finance",
+  "source": "AKShare / 新浪指数",
   "source_dates": [
-    "AKShare / 新浪指数=2026-12-10",
+    "AKShare / 新浪指数=2026-12-11",
     "Yahoo Finance=2026-12-11"
   ],
-  "updated_utc": "2026-12-11T03:45:43+00:00",
-  "session": "intraday",
-  "collected_at_cn": "2026-12-11T11:45:39+08:00",
+  "updated_utc": "2026-12-12T10:57:11+00:00",
+  "session": "final",
+  "collected_at_cn": "2026-12-12T18:57:07+08:00",
   "status": "ok"
 }
