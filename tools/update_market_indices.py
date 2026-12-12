@@ -242,6 +242,22 @@ def main() -> None:
     run_today = run_started_cn.date().isoformat()
     run_stamp = run_started_cn.isoformat(timespec="seconds")
     before_final_bar = (run_started_cn.hour, run_started_cn.minute) < (15, 20)
+    # 延迟到次日、周末的任务也必须补齐最近已收盘交易日。
+    from github_schedule_trigger import a_share_trading_status
+    expected = run_started_cn.date()
+    if before_final_bar:
+        expected -= timedelta(days=1)
+    for _ in range(20):
+        state, reason = a_share_trading_status(expected)
+        if state == "open":
+            break
+        if state == "unknown":
+            raise ValueError(reason)
+        expected -= timedelta(days=1)
+    else:
+        raise ValueError("无法确定最近完整收盘交易日")
+    expected_final = expected.isoformat()
+    print(f"应补齐的最近完整收盘交易日：{expected_final}", flush=True)
     stock_latest = latest_stock_trading_day()
     if stock_latest:
         print(f"个股数据最新交易日交叉核验基准：{stock_latest}", flush=True)
@@ -271,6 +287,14 @@ def main() -> None:
                     f"各源结果：{'；'.join(diagnostics)}。保留原文件并将任务标记为失败"
                 )
 
+            # 不以采集时间戳或盘中K线冒充最近完整收盘日。
+            final_rows = frame[frame["session"] == "final"]
+            latest_final = str(final_rows.iloc[-1]["date"]) if not final_rows.empty else ""
+            if latest_final < expected_final:
+                raise ValueError(
+                    f"完整收盘日线仅到 {latest_final}，应到 {expected_final}；"
+                    f"各源结果：{'；'.join(diagnostics)}"
+                )
             combined = merge_with_existing(code, frame)
             target = OUT / f"{code}.csv"
             tmp = OUT / f"{code}.csv.tmp"
