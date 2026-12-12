@@ -16,6 +16,7 @@ on:
     - cron: '30 9 * * 1-5'   # 北京时间17:30
     - cron: '0 10 * * 1-5'   # 北京时间18:00
     - cron: '30 10 * * 1-5'  # 北京时间18:30
+    - cron: '17 1 * * 6'    # 周六09:17，仅在最近收盘数据未齐时补采
   push:
     paths:
       - tools/update_market_indices.py
@@ -33,9 +34,45 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Check A-share official trading days
+      - name: Check trading session and outstanding completed candles
         id: calendar
-        run: python tools/github_schedule_trigger.py --check-trading-day
+        shell: bash
+        run: |
+          python - <<'PY'
+          import csv, os
+          from datetime import datetime, timedelta
+          from zoneinfo import ZoneInfo
+          from tools.github_schedule_trigger import a_share_trading_status
+          now = datetime.now(ZoneInfo("Asia/Shanghai"))
+          today = now.date()
+          state, reason = a_share_trading_status(today)
+          if state == "unknown":
+              raise SystemExit(reason)
+          target = today if (now.hour, now.minute) >= (15, 20) else today - timedelta(days=1)
+          for _ in range(20):
+              status, why = a_share_trading_status(target)
+              if status == "open":
+                  break
+              if status == "unknown":
+                  raise SystemExit(why)
+              target -= timedelta(days=1)
+          else:
+              raise SystemExit("无法确定最近收盘交易日")
+          expected = target.isoformat()
+          complete = True
+          for code in ("sh000001", "sz399001"):
+              try:
+                  with open(f"indexes/{code}.csv", encoding="utf-8-sig", newline="") as fp:
+                      latest = max((r["date"] for r in csv.DictReader(fp) if r.get("session") == "final"), default="")
+              except (OSError, KeyError):
+                  latest = ""
+              print(f"{code}: 完整收盘={latest}, 目标={expected}")
+              complete = complete and latest >= expected
+          needed = state == "open" or not complete
+          print(f"今日={state}, 最近收盘={expected}, 需要采集={needed}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as fp:
+              fp.write(f"trading_day={str(needed).lower()}\n")
+          PY
       - uses: actions/setup-python@v5
         if: steps.calendar.outputs.trading_day == 'true'
         with:
