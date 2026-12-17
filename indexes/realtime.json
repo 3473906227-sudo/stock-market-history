@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T06:56:16+00:00",
+  "generated_at": "2026-12-17T13:59:19+00:00",
   "source": "GitHub Actions intraday index quote relay",
   "refresh_target_seconds": 300,
-  "market_time": "2026-12-17 14:56:16",
+  "market_time": "2026-12-17 21:59:19",
   "quotes": {
     "sh000001": {
-      "price": 3614.2,
+      "price": 3616.04,
       "prev_close": 3622.14,
-      "change": -7.94,
-      "change_pct": -0.22,
+      "change": -6.1,
+      "change_pct": -0.17,
       "provider_time": null,
       "time_verified": false,
       "date": "",
@@ -18,13 +18,13 @@
       "open": 3627.66,
       "high": 3633.41,
       "low": 3612.02,
-      "volume": 382739865.0,
-      "amount": 613597252120.0
+      "volume": 390367016.0,
+      "amount": 624270870547.7
     },
     "sz399001": {
-      "price": 10813.43,
+      "price": 10813.23,
       "prev_close": 10806.19,
-      "change": 7.24,
+      "change": 7.04,
       "change_pct": 0.07,
       "provider_time": null,
       "time_verified": false,
@@ -34,8 +34,8 @@
       "open": 10853.66,
       "high": 10930.45,
       "low": 10800.97,
-      "volume": 474297060.0,
-      "amount": 715384823776.3752
+      "volume": 483184339.0,
+      "amount": 727146488843.5309
     }
   }
 }
