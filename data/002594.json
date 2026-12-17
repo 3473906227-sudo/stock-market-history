@@ -1,8 +1,8 @@
 {
   "symbol": "002594",
   "source": "Yahoo Finance",
-  "rows": 3756,
-  "latest_trading_day": "2026-12-15",
-  "synced_utc": "2026-12-16T19:56:48+00:00",
-  "sync_mode": "preclose_history_only"
+  "rows": 3757,
+  "latest_trading_day": "2026-12-16",
+  "synced_utc": "2026-12-17T10:21:09+00:00",
+  "sync_mode": "regular_daily"
 }
