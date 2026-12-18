@@ -3,13 +3,13 @@
   "name": "深证成指",
   "latest_trading_day": "2026-12-18",
   "rows": 800,
-  "source": "Yahoo Finance",
+  "source": "AKShare / 新浪指数",
   "source_dates": [
-    "AKShare / 新浪指数=2026-12-17",
+    "AKShare / 新浪指数=2026-12-18",
     "Yahoo Finance=2026-12-18"
   ],
-  "updated_utc": "2026-12-18T09:39:44+00:00",
+  "updated_utc": "2026-12-18T13:34:34+00:00",
   "session": "final",
-  "collected_at_cn": "2026-12-18T17:39:30+08:00",
+  "collected_at_cn": "2026-12-18T21:34:26+08:00",
   "status": "ok"
 }
