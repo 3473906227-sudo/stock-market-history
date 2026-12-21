@@ -1,41 +1,41 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T06:58:44+00:00",
+  "generated_at": "2026-12-21T16:44:49+00:00",
   "source": "GitHub Actions intraday index quote relay",
   "refresh_target_seconds": 300,
-  "market_time": "2026-12-21 14:58:44",
+  "market_time": "2026-12-22 00:44:49",
   "quotes": {
     "sh000001": {
-      "price": 3626.76,
+      "price": 3624.26,
       "prev_close": 3619.74,
-      "change": 7.02,
-      "change_pct": 0.19,
+      "change": 4.52,
+      "change_pct": 0.12,
       "provider_time": null,
       "time_verified": false,
       "date": "",
       "source": "腾讯财经备用行情",
       "has_ohlc": false,
-      "open": 3626.76,
-      "high": 3626.76,
-      "low": 3626.76,
-      "volume": 409133985.0,
-      "amount": 636303.12
+      "open": 3624.26,
+      "high": 3624.26,
+      "low": 3624.26,
+      "volume": 414757263.0,
+      "amount": 635890.8
     },
     "sz399001": {
-      "price": 10835.28,
+      "price": 10833.03,
       "prev_close": 10722.55,
-      "change": 112.73,
-      "change_pct": 1.05,
+      "change": 110.48,
+      "change_pct": 1.03,
       "provider_time": null,
       "time_verified": false,
       "date": "",
       "source": "腾讯财经备用行情",
       "has_ohlc": false,
-      "open": 10835.28,
-      "high": 10835.28,
-      "low": 10835.28,
-      "volume": 534066186.0,
-      "amount": 365079.57
+      "open": 10833.03,
+      "high": 10833.03,
+      "low": 10833.03,
+      "volume": 541012592.0,
+      "amount": 365054.6
     }
   }
 }
