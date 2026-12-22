@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22T15:08:43+00:00",
+  "updated_utc": "2026-12-22T15:48:36+00:00",
   "success_count": 2,
   "failed_codes": [],
   "indices": [
@@ -13,9 +13,9 @@
         "AKShare / 新浪指数=2026-12-22",
         "Yahoo Finance=2026-12-22"
       ],
-      "updated_utc": "2026-12-22T15:08:40+00:00",
+      "updated_utc": "2026-12-22T15:48:33+00:00",
       "session": "final",
-      "collected_at_cn": "2026-12-22T23:08:34+08:00",
+      "collected_at_cn": "2026-12-22T23:48:25+08:00",
       "status": "ok"
     },
     {
@@ -28,9 +28,9 @@
         "AKShare / 新浪指数=2026-12-22",
         "Yahoo Finance=2026-12-22"
       ],
-      "updated_utc": "2026-12-22T15:08:42+00:00",
+      "updated_utc": "2026-12-22T15:48:35+00:00",
       "session": "final",
-      "collected_at_cn": "2026-12-22T23:08:34+08:00",
+      "collected_at_cn": "2026-12-22T23:48:25+08:00",
       "status": "ok"
     }
   ]
