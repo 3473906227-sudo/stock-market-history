@@ -1,15 +1,15 @@
 {
   "code": "sz399001",
   "name": "深证成指",
-  "latest_trading_day": "2026-12-22",
+  "latest_trading_day": "2026-12-23",
   "rows": 800,
-  "source": "AKShare / 新浪指数",
+  "source": "Yahoo Finance",
   "source_dates": [
     "AKShare / 新浪指数=2026-12-22",
-    "Yahoo Finance=2026-12-21"
+    "Yahoo Finance=2026-12-23"
   ],
-  "updated_utc": "2026-12-22T17:39:04+00:00",
+  "updated_utc": "2026-12-23T10:06:31+00:00",
   "session": "final",
-  "collected_at_cn": "2026-12-23T01:38:58+08:00",
+  "collected_at_cn": "2026-12-23T18:06:26+08:00",
   "status": "ok"
 }
