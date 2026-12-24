@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24T10:26:44+00:00",
+  "updated_utc": "2026-12-24T14:36:01+00:00",
   "success_count": 2,
   "failed_codes": [],
   "indices": [
@@ -13,9 +13,9 @@
         "AKShare / 新浪指数=2026-12-24",
         "Yahoo Finance=2026-12-24"
       ],
-      "updated_utc": "2026-12-24T10:26:42+00:00",
+      "updated_utc": "2026-12-24T14:35:57+00:00",
       "session": "final",
-      "collected_at_cn": "2026-12-24T18:26:38+08:00",
+      "collected_at_cn": "2026-12-24T22:35:53+08:00",
       "status": "ok"
     },
     {
@@ -23,14 +23,14 @@
       "name": "深证成指",
       "latest_trading_day": "2026-12-24",
       "rows": 800,
-      "source": "Yahoo Finance",
+      "source": "AKShare / 新浪指数",
       "source_dates": [
-        "AKShare / 新浪指数=2026-12-23",
+        "AKShare / 新浪指数=2026-12-24",
         "Yahoo Finance=2026-12-24"
       ],
-      "updated_utc": "2026-12-24T10:26:44+00:00",
+      "updated_utc": "2026-12-24T14:36:00+00:00",
       "session": "final",
-      "collected_at_cn": "2026-12-24T18:26:38+08:00",
+      "collected_at_cn": "2026-12-24T22:35:53+08:00",
       "status": "ok"
     }
   ]
