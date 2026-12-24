@@ -2,7 +2,7 @@
   "ok": true,
   "source": "GitHub Actions / 个股、官方行业、上证、深证完整收盘日线",
   "method": "非预测：使用同一完整收盘交易日的1/5/20日真实收益、相对两市与所属行业超额收益、MA20/MA60和成交量比进行规则判断。",
-  "generated_at_cn": "2026-12-24 18:52:31",
+  "generated_at_cn": "2026-12-24 22:36:34",
   "asof": "2026-12-24",
   "count": 158,
   "ready_count": 124,
@@ -34,7 +34,7 @@
       "sh_ret20": 3.073,
       "sz_ret5": -3.1,
       "sz_ret20": 3.907,
-      "relative_market5": 2.288,
+      "relative_market5": 2.287,
       "relative_market20": 4.031,
       "relative_sector5": 7.512,
       "relative_sector20": -1.151,
@@ -45,7 +45,7 @@
       "label": "偏强",
       "tone": "bias-strong",
       "reason": "截至2026-12-24：个股近5/20日+0.29%/+7.52%；较上证、深证均值超额+2.29/+4.03个百分点；较所属行业超额+7.51/-1.15个百分点；收盘价站上MA20，中期均线尚未完全走强；当日成交量约为前5日均量的0.47倍。此为真实历史行情状态，不是预测。",
-      "relative5": 4.9,
+      "relative5": 4.899,
       "relative20": 1.44
     },
     {
@@ -352,7 +352,7 @@
       "sh_ret20": 3.073,
       "sz_ret5": -3.1,
       "sz_ret20": 3.907,
-      "relative_market5": 5.796,
+      "relative_market5": 5.795,
       "relative_market20": 1.234,
       "relative_sector5": 6.671,
       "relative_sector20": -6.173,
@@ -362,8 +362,8 @@
       "volume_ratio": 2.396,
       "label": "短期反弹",
       "tone": "rebound",
-      "reason": "截至2026-12-24：个股近5/20日+3.80%/+4.72%；较上证、深证均值超额+5.80/+1.23个百分点；较所属行业超额+6.67/-6.17个百分点；收盘价站上MA20，中期均线尚未完全走强；当日成交量约为前5日均量的2.40倍。此为真实历史行情状态，不是预测。",
-      "relative5": 6.234,
+      "reason": "截至2026-12-24：个股近5/20日+3.80%/+4.72%；较上证、深证均值超额+5.79/+1.23个百分点；较所属行业超额+6.67/-6.17个百分点；收盘价站上MA20，中期均线尚未完全走强；当日成交量约为前5日均量的2.40倍。此为真实历史行情状态，不是预测。",
+      "relative5": 6.233,
       "relative20": -2.47
     },
     {
@@ -1660,7 +1660,7 @@
       "sh_ret20": 3.073,
       "sz_ret5": -3.1,
       "sz_ret20": 3.907,
-      "relative_market5": 0.6,
+      "relative_market5": 0.599,
       "relative_market20": -3.043,
       "relative_sector5": 2.274,
       "relative_sector20": -8.644,
@@ -1991,7 +1991,7 @@
       "sz_ret5": -3.1,
       "sz_ret20": 3.907,
       "relative_market5": 1.221,
-      "relative_market20": -1.362,
+      "relative_market20": -1.361,
       "relative_sector5": 0.574,
       "relative_sector20": -3.082,
       "ma20": 22.8255,
@@ -2002,7 +2002,7 @@
       "tone": "neutral",
       "reason": "截至2026-12-24：个股近5/20日-0.78%/+2.13%；较上证、深证均值超额+1.22/-1.36个百分点；较所属行业超额+0.57/-3.08个百分点；收盘价在MA20、MA60上方且MA20高于MA60；当日成交量约为前5日均量的0.77倍。此为真实历史行情状态，不是预测。",
       "relative5": 0.897,
-      "relative20": -2.222
+      "relative20": -2.221
     },
     {
       "symbol": "600729",
@@ -2231,7 +2231,7 @@
       "sz_ret5": -3.1,
       "sz_ret20": 3.907,
       "relative_market5": 1.182,
-      "relative_market20": -5.682,
+      "relative_market20": -5.681,
       "relative_sector5": -2.193,
       "relative_sector20": -0.757,
       "ma20": 13.5435,
@@ -2242,7 +2242,7 @@
       "tone": "bias-weak",
       "reason": "截至2026-12-24：个股近5/20日-0.81%/-2.19%；较上证、深证均值超额+1.18/-5.68个百分点；较所属行业超额-2.19/-0.76个百分点；收盘价处于MA20下方；当日成交量约为前5日均量的0.76倍。此为真实历史行情状态，不是预测。",
       "relative5": -0.506,
-      "relative20": -3.22
+      "relative20": -3.219
     },
     {
       "symbol": "600926",
@@ -3010,7 +3010,7 @@
       "sh_ret20": 3.073,
       "sz_ret5": -3.1,
       "sz_ret20": 3.907,
-      "relative_market5": 3.842,
+      "relative_market5": 3.841,
       "relative_market20": 13.97,
       "relative_sector5": 0.94,
       "relative_sector20": 2.274,
@@ -3191,7 +3191,7 @@
       "sz_ret5": -3.1,
       "sz_ret20": 3.907,
       "relative_market5": 7.149,
-      "relative_market20": 0.673,
+      "relative_market20": 0.674,
       "relative_sector5": 4.81,
       "relative_sector20": 3.618,
       "ma20": 5.3002,
@@ -3821,7 +3821,7 @@
       "sz_ret5": -3.1,
       "sz_ret20": 3.907,
       "relative_market5": -7.014,
-      "relative_market20": 1.024,
+      "relative_market20": 1.025,
       "relative_sector5": -3.204,
       "relative_sector20": -4.93,
       "ma20": 224.775,
@@ -3832,7 +3832,7 @@
       "tone": "bias-weak",
       "reason": "截至2026-12-24：个股近5/20日-9.01%/+4.51%；较上证、深证均值超额-7.01/+1.02个百分点；较所属行业超额-3.20/-4.93个百分点；收盘价在MA20、MA60下方且MA20低于MA60；当日成交量约为前5日均量的0.67倍。此为真实历史行情状态，不是预测。",
       "relative5": -5.109,
-      "relative20": -1.953
+      "relative20": -1.952
     },
     {
       "symbol": "603993",
