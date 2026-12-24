@@ -1,36 +1,36 @@
 {
-  "updated_utc": "2026-12-23T17:30:17+00:00",
+  "updated_utc": "2026-12-24T10:26:44+00:00",
   "success_count": 2,
   "failed_codes": [],
   "indices": [
     {
       "code": "sh000001",
       "name": "上证指数",
-      "latest_trading_day": "2026-12-23",
+      "latest_trading_day": "2026-12-24",
       "rows": 800,
       "source": "AKShare / 新浪指数",
       "source_dates": [
-        "AKShare / 新浪指数=2026-12-23",
-        "Yahoo Finance=2026-12-21"
+        "AKShare / 新浪指数=2026-12-24",
+        "Yahoo Finance=2026-12-24"
       ],
-      "updated_utc": "2026-12-23T17:30:14+00:00",
+      "updated_utc": "2026-12-24T10:26:42+00:00",
       "session": "final",
-      "collected_at_cn": "2026-12-24T01:30:10+08:00",
+      "collected_at_cn": "2026-12-24T18:26:38+08:00",
       "status": "ok"
     },
     {
       "code": "sz399001",
       "name": "深证成指",
-      "latest_trading_day": "2026-12-23",
+      "latest_trading_day": "2026-12-24",
       "rows": 800,
-      "source": "AKShare / 新浪指数",
+      "source": "Yahoo Finance",
       "source_dates": [
         "AKShare / 新浪指数=2026-12-23",
-        "Yahoo Finance=2026-12-21"
+        "Yahoo Finance=2026-12-24"
       ],
-      "updated_utc": "2026-12-23T17:30:16+00:00",
+      "updated_utc": "2026-12-24T10:26:44+00:00",
       "session": "final",
-      "collected_at_cn": "2026-12-24T01:30:10+08:00",
+      "collected_at_cn": "2026-12-24T18:26:38+08:00",
       "status": "ok"
     }
   ]
