@@ -6,10 +6,10 @@
   "source": "AKShare / 新浪指数",
   "source_dates": [
     "AKShare / 新浪指数=2026-12-28",
-    "Yahoo Finance=2026-12-28"
+    "Yahoo Finance=2026-12-25"
   ],
-  "updated_utc": "2026-12-28T11:35:52+00:00",
+  "updated_utc": "2026-12-28T17:27:19+00:00",
   "session": "final",
-  "collected_at_cn": "2026-12-28T19:35:50+08:00",
+  "collected_at_cn": "2026-12-29T01:27:16+08:00",
   "status": "ok"
 }
