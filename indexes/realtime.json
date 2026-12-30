@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T07:42:06+00:00",
+  "generated_at": "2026-12-30T15:35:09+00:00",
   "source": "GitHub Actions intraday index quote relay",
   "refresh_target_seconds": 300,
-  "market_time": "2026-12-30 15:42:06",
+  "market_time": "2026-12-30 23:35:09",
   "quotes": {
     "sh000001": {
       "price": 3583.57,
