@@ -1,10 +1,10 @@
 {
-  "run_at": "2026-12-29 19:05:45",
-  "github_run_id": "52506581645",
-  "expected_trading_day": "2026-12-29",
+  "run_at": "2026-12-30 18:52:05",
+  "github_run_id": "52734236891",
+  "expected_trading_day": "2026-12-30",
   "mode": "full",
   "ok": true,
-  "reason": "2026-12-29 报价 117/117，最新完整日K 117/117，仍缺交易日的板块 0，新增完整日K 117 条",
+  "reason": "2026-12-30 报价 117/117，最新完整日K 117/117，仍缺交易日的板块 0，新增完整日K 117 条",
   "board_count": 117,
   "quote_fresh_count": 117,
   "quote_stale_count": 0,
@@ -500,6 +500,6 @@
   ],
   "history_gaps": [],
   "history_added_rows": 117,
-  "history_added_snapshot_rows": 43,
+  "history_added_snapshot_rows": 55,
   "history_source_errors": {}
 }
