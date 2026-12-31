@@ -1,8 +1,8 @@
 {
   "symbol": "601728",
   "source": "Yahoo Finance",
-  "rows": 1299,
-  "latest_trading_day": "2026-12-30",
-  "synced_utc": "2026-12-30T15:23:01+00:00",
+  "rows": 1300,
+  "latest_trading_day": "2026-12-31",
+  "synced_utc": "2026-12-31T11:28:46+00:00",
   "sync_mode": "regular_daily"
 }
